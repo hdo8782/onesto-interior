@@ -7,7 +7,7 @@
 <meta name="description" content="아파트·주거 인테리어 오네스토. 하자 없는 마감을 기준으로 시공하고 A/S 기간 제한 없이 책임집니다. 실측·상담 무료, 12월 31일까지 계약 시 가전 증정 또는 시스템에어컨 업그레이드. 010-8508-6457">
 <meta property="og:title" content="오네스토 인테리어 | A/S 기간이 따로 없습니다">
 <meta property="og:description" content="설계부터 시공까지 한 팀. 공사가 끝난 뒤에도 전화 한 통이면 됩니다. 무료 실측 010-8508-6457">
-<meta property="og:image" content="https://hdo8782.github.io/onesto-interior/""img/hero.jpg">
+<meta property="og:image" content="https://hdo8782.github.io/onesto-interior/img/hero.jpg">
 <meta property="og:url" content="https://hdo8782.github.io/onesto-interior/">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -128,6 +128,11 @@ details p{padding:0 18px 18px;color:var(--mute);font-size:15px}
 .chip{font:inherit;font-weight:600;text-align:left;padding:15px 14px;border:1px solid var(--line);border-radius:10px;background:#fbfaf8;color:var(--ink);cursor:pointer}
 .chip[aria-pressed="true"]{border-color:var(--olive);background:#eef0e4;outline:2px solid var(--olive)}
 .back{font:inherit;font-size:13.5px;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;justify-self:start;padding:4px 0}
+.form .agree{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13.5px;line-height:1.5}
+.form .agree input{width:20px;height:20px;margin-top:1px;flex:none}
+.form .agree a{text-decoration:underline}
+.form .agree_t{font-size:12.5px;color:var(--mute);line-height:1.6;background:#f6f3ec;border-radius:10px;padding:10px 12px}
+.form .agree_t[hidden]{display:none}
 .form .after{font-size:12.5px;color:var(--mute);text-align:center}
 #review[hidden]{display:none}
 .rv{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -306,7 +311,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
   <div class="wrap reveal">
     <h2>상담부터 시공까지</h2>
     <div class="steps">
-      <div><p class="no">01</p><h3>전화·문자 상담 <span class="free">무료</span></h3><p>지역, 평형, 원하는 공사 시기만 알려 주세요.</p></div>
+      <div><p class="no">01</p><h3>전화·문자 상담 <span class="free">무료</span></h3><p>공사할 곳, 지역, 시기와 연락처를 남겨 주세요.</p></div>
       <div><p class="no">02</p><h3>현장 실측 <span class="free">무료</span></h3><p>디자이너가 집을 직접 보고 구조와 상태를 확인합니다.</p></div>
       <div><p class="no">03</p><h3>디자인 제안·견적</h3><p>생활 방식에 맞춘 디자인과 공사 범위별 견적을 드립니다.</p></div>
       <div><p class="no">04</p><h3>계약·시공·A/S</h3><p>설계한 팀이 현장 마감까지 진행하고 공사 뒤에도 책임집니다.</p></div>
@@ -336,7 +341,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
   <div class="wrap reveal">
     <h2>자주 묻는 질문</h2>
     <div class="faq">
-      <details><summary>상담이나 실측만 받아도 되나요?</summary><p>네. 실측과 상담은 무료입니다. 지역, 평형, 원하는 공사 시기만 알려 주시면 일정을 잡습니다.</p></details>
+      <details><summary>상담이나 실측만 받아도 되나요?</summary><p>네. 실측과 상담은 무료입니다. 연락처와 공사할 곳, 지역, 시기를 남겨 주시면 연락드려 일정을 잡습니다.</p></details>
       <details><summary>비용은 어떻게 정해지나요?</summary><p>평형과 공사 범위(전체 공사인지 일부 공사인지)에 따라 달라집니다. 실측을 한 뒤에 공사 범위별로 견적서를 드립니다. 평형과 원하는 범위를 알려 주시면 상담 때 어느 정도 규모가 될지 먼저 말씀드립니다.</p></details>
       <details><summary>하자가 생기면 어떻게 하나요?</summary><p>아무리 꼼꼼히 마감해도 하자는 생길 수 있습니다. 그럴 때는 기간을 따지지 않고 확인해서 보수합니다. 지금까지도 그렇게 해 왔습니다. 범위와 진행 방식은 계약 전에 설명드립니다.</p></details>
       <details><summary>A/S는 얼마 동안 받을 수 있나요?</summary><p>기간을 따로 정해 두지 않습니다. 공사가 끝난 뒤 불편한 곳이 생기면 연락 주세요. 범위와 진행 방식은 계약 전에 설명드립니다.</p></details>
@@ -361,7 +366,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
       </ul>
     </div>
     <form class="form reveal" id="f" autocomplete="off">
-      <p class="stepno" id="stepno">1 / 3 · 이름과 연락처 없이 30초면 끝납니다</p>
+      <p class="stepno" id="stepno">1 / 3 · 1분이면 끝납니다</p>
       <input type="hidden" id="f_k"><input type="hidden" id="f_s"><input type="hidden" id="f_t">
       <div class="step" data-step="1">
         <p class="q">어떤 공간을 고치시나요?</p>
@@ -377,6 +382,10 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
       <div class="step" data-step="3" hidden>
         <label>지역·건물 이름<input id="f_a" type="text" placeholder="예: OO동 OO아파트" required></label>
         <label>평형 (모르면 비워 두세요)<input id="f_p" type="text" inputmode="numeric" placeholder="예: 32평"></label>
+        <label>이름<input id="f_n" type="text" autocomplete="name" placeholder="예: 홍길동" maxlength="20" required></label>
+        <label>연락처<input id="f_c" type="tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678" maxlength="13" required></label>
+        <label class="agree"><input id="f_g" type="checkbox" required><span>개인정보 수집·이용에 동의합니다. <a href="#" id="agree_more">내용 보기</a></span></label>
+        <p class="agree_t" id="agree_t" hidden>수집 항목: 이름, 연락처, 입력하신 상담 내용. 이용 목적: 상담 연락과 일정 안내. 보유 기간: 상담이 끝난 뒤 1년 안에 파기합니다. 동의하지 않으실 수 있으나 동의하지 않으면 상담 접수가 어렵습니다. 전화(010-8508-6457)로는 바로 상담하실 수 있습니다.</p>
         <input type="text" id="f_h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button class="btn olive" type="submit" data-ev="sms_submit">문자 작성하고 상담 예약</button>
         <p class="after">누르면 문자 작성 화면이 열립니다. 전송은 직접 누르셔야 전달됩니다.</p>
@@ -392,7 +401,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
           <a class="btn line" id="fb_mail" href="#" data-ev="mail_msg">이메일로 보내기</a>
         </div>
       </div>
-      <p class="priv" id="priv">입력한 내용은 이 페이지에 저장되지 않고 문자 작성 화면으로만 넘어갑니다.</p>
+      <p class="priv" id="priv">입력한 이름과 연락처는 상담 연락을 위해서만 오네스토에 전달됩니다.</p>
     </form>
   </div>
 </section>
@@ -435,17 +444,17 @@ tick();setInterval(tick,1000);
 
 // 상담 접수 시트 주소. 구글 Apps Script 배포 주소를 넣으면 폼 내용이 시트에도 쌓인다. 비어 있으면 문자·이메일만 쓴다
 const SHEET_URL='https://script.google.com/macros/s/AKfycbx_cx4OY94yWRQAmBZgd_v_6TJ1keFGVGelCrA1miFYlMl7HM1yf2L9TLslwl9hsOcF/exec';
-if(SHEET_URL)document.getElementById('priv').textContent='입력한 내용은 상담 접수를 위해 오네스토에 전달됩니다. 이름과 연락처는 받지 않습니다.';
+if(SHEET_URL)document.getElementById('priv').textContent='입력한 이름과 연락처는 상담 연락을 위해서만 오네스토에 전달됩니다.';
 
 // 문자 상담: 입력한 내용으로 문자 본문을 만든다
 document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
-  const body=['안녕하세요. 인테리어 상담 받고 싶습니다.','공사할 곳: '+f_k.value,'공사 범위: '+f_s.value,'지역·건물: '+f_a.value.trim(),'평형: '+(f_p.value.trim()||'모름'),'공사 희망 시기: '+f_t.value].join('\n');
+  const body=['안녕하세요. 인테리어 상담 받고 싶습니다.','이름: '+f_n.value.trim(),'공사할 곳: '+f_k.value,'공사 범위: '+f_s.value,'지역·건물: '+f_a.value.trim(),'평형: '+(f_p.value.trim()||'모름'),'공사 희망 시기: '+f_t.value].join('\n');
   if(SHEET_URL){
     // 응답은 읽지 않는다(no-cors). 실패해도 아래 문자·이메일 흐름은 그대로 이어진다
     const q=new URLSearchParams(location.search);
     fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},keepalive:true,
-      body:JSON.stringify({kind:f_k.value,scope:f_s.value,area:f_a.value.trim(),size:f_p.value.trim()||'모름',when:f_t.value,website:f_h.value,
+      body:JSON.stringify({name:f_n.value.trim(),phone:f_c.value.replace(/[^0-9]/g,''),agree:f_g.checked,kind:f_k.value,scope:f_s.value,area:f_a.value.trim(),size:f_p.value.trim()||'모름',when:f_t.value,website:f_h.value,
         device:/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'휴대폰':'컴퓨터',
         source:q.get('utm_source')||(document.referrer?new URL(document.referrer).hostname:'직접 방문')})}).catch(()=>{});
   }
@@ -477,11 +486,15 @@ if(REVIEWS.length){
   document.getElementById('review').hidden=false;
 }
 
+// 연락처: 숫자만 받아 010-0000-0000 모양으로 맞춘다. 휴대폰 번호가 아니면 제출을 막는다
+f_c.addEventListener('input',()=>{const d=f_c.value.replace(/[^0-9]/g,'').slice(0,11);f_c.value=d.length>7?d.slice(0,3)+'-'+d.slice(3,7)+'-'+d.slice(7):d.length>3?d.slice(0,3)+'-'+d.slice(3):d;f_c.setCustomValidity('')});
+document.getElementById('f').addEventListener('submit',e=>{const d=f_c.value.replace(/[^0-9]/g,'');if(!/^01[016789][0-9]{7,8}$/.test(d)){f_c.setCustomValidity('휴대폰 번호를 010-0000-0000 모양으로 적어 주세요');f_c.reportValidity();e.stopImmediatePropagation();e.preventDefault()}},true);
+document.getElementById('agree_more').addEventListener('click',e=>{e.preventDefault();const t=document.getElementById('agree_t');t.hidden=!t.hidden});
 // 폼 단계 이동: 한 번에 한 질문만 보여 이탈을 줄인다. 각 단계 진입을 dataLayer에 남겨 어디서 빠지는지 본다
 (function(){
   const steps=[...document.querySelectorAll('.step')],no=document.getElementById('stepno');
   const go=n=>{steps.forEach(s=>s.hidden=s.dataset.step!=String(n));
-    no.textContent=n+' / 3 · 이름과 연락처 없이 30초면 끝납니다';
+    no.textContent=n+' / 3 · 1분이면 끝납니다';
     dataLayer.push({event:'form_step',step:n});
     if(n==3)setTimeout(()=>document.getElementById('f_a').focus({preventScroll:true}),50)};
   document.getElementById('f').addEventListener('click',e=>{
