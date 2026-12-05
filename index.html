@@ -449,7 +449,7 @@ if(SHEET_URL)document.getElementById('priv').textContent='입력한 이름과 �
 // 방문 기록: 이름·연락처 없이 방문, 스크롤, 버튼 클릭, 폼 단계만 같은 시트의 "방문기록" 탭에 쌓는다. 브라우저를 닫을 때 한 번에 보낸다
 window.dataLayer=window.dataLayer||[];
 const VID=(()=>{try{let v=localStorage.getItem('onesto_vid');if(!v){v=Math.random().toString(36).slice(2,10);localStorage.setItem('onesto_vid',v)}return v}catch(e){return Math.random().toString(36).slice(2,10)}})();
-const SRC=(()=>{const q=new URLSearchParams(location.search);try{return q.get('utm_source')||(document.referrer?new URL(document.referrer).hostname:'직접 방문')}catch(e){return '직접 방문'}})();
+const SRC=(()=>{const q=new URLSearchParams(location.search),s=q.get('utm_source'),c=q.get('utm_campaign');if(s)return c?s+'/'+c:s;try{return document.referrer?new URL(document.referrer).hostname:'직접 방문'}catch(e){return '직접 방문'}})();
 const DEV=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'휴대폰':'컴퓨터';
 const LOGQ=[];
 const _dlpush=dataLayer.push.bind(dataLayer);
@@ -475,7 +475,7 @@ document.getElementById('f').addEventListener('submit',e=>{
     fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},keepalive:true,
       body:JSON.stringify({name:f_n.value.trim(),phone:f_c.value.replace(/[^0-9]/g,''),agree:f_g.checked,kind:f_k.value,scope:f_s.value,area:f_a.value.trim(),size:f_p.value.trim()||'모름',when:f_t.value,website:f_h.value,
         device:/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'휴대폰':'컴퓨터',
-        source:q.get('utm_source')||(document.referrer?new URL(document.referrer).hostname:'직접 방문')})}).catch(()=>{});
+        source:SRC})}).catch(()=>{});
   }
   // 문자 앱이 열리지 않는 곳(컴퓨터, 카카오톡·인스타그램 안의 브라우저)에서도 막다른 길이 되지 않게 복사·이메일 화면을 보여 준다
   const showFb=()=>{
