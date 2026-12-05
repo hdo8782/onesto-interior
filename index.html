@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"오네스토 인테리어 디자인 스튜디오","telephone":"+82-10-8508-6457","email":"onesto2025@gmail.com","address":{"@type":"PostalAddress","streetAddress":"삼성로115길 16-3, 2층","addressLocality":"강남구","addressRegion":"서울특별시","addressCountry":"KR"},"url":"https://www.onestodesign.com/","image":"img/hero.jpg"}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"오네스토 인테리어 디자인 스튜디오","telephone":"+82-10-8508-6457","email":"onesto2025@gmail.com","address":{"@type":"PostalAddress","streetAddress":"삼성로115길 16-3, 2층","addressLocality":"강남구","addressRegion":"서울특별시","addressCountry":"KR"},"url":"https://www.onestodesign.com/","image":"https://hdo8782.github.io/onesto-interior/img/hero.jpg"}
 </script>
 <style>
 :root{--olive:#585b47;--olive-d:#43463a;--cream:#f4f2ee;--sand:#e8e3da;--ink:#22221e;--mute:#6c6a63;--wood:#b89b78;--line:#d9d4ca}
@@ -52,7 +52,7 @@ header .tel{font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;
 
 section{position:relative}
 .blk{padding:72px 0}
-.kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a6c47;font-weight:700;margin-bottom:10px}
+.kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#7a5f3d;font-weight:700;margin-bottom:10px}
 h2{font-size:clamp(25px,4.4vw,38px);line-height:1.3;font-weight:800;letter-spacing:-.02em}
 .sec-lead{margin-top:12px;color:var(--mute);max-width:600px;font-size:16px}
 
@@ -133,6 +133,9 @@ details p{padding:0 18px 18px;color:var(--mute);font-size:15px}
 .form .agree a{text-decoration:underline}
 .form .agree_t{font-size:12.5px;color:var(--mute);line-height:1.6;background:#f6f3ec;border-radius:10px;padding:10px 12px}
 .form .agree_t[hidden]{display:none}
+:focus-visible{outline:3px solid #7a5f3d;outline-offset:2px}
+.lgnote{max-width:1080px;margin:0 auto 18px;padding:12px 20px;background:rgba(255,244,214,.96);color:#4a3a10;font-weight:700;font-size:14px;border-radius:10px}
+.lgnote[hidden]{display:none}
 .form .after{font-size:12.5px;color:var(--mute);text-align:center}
 #review[hidden]{display:none}
 .rv{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -202,7 +205,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
       <a class="btn main" href="tel:01085086457" data-ev="tel_hero">무료 실측 전화 상담</a>
       <a class="btn sub" href="#ask" data-ev="ask_hero">문자로 상담 예약</a>
     </div>
-    <a class="pill" href="#event">12월 31일까지 계약하면 <b>가전 증정 또는 시스템에어컨 업그레이드</b></a>
+    <a class="pill" href="#event">신년맞이 이벤트 <b>가전 증정 또는 시스템에어컨 업그레이드</b></a>
   </div>
 </section>
 
@@ -210,15 +213,8 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
   <div class="wrap reveal">
     <div class="top">
       <div>
-        <h2>12월 31일까지 계약하시면<br>한 가지를 드립니다</h2>
-        <p class="sub">확장 이전을 기념하는 이벤트입니다.</p>
-      </div>
-      <div class="count" id="count" aria-live="off">
-        <span class="lbl">마감까지</span>
-        <div><b id="cd">-</b><small>일</small></div>
-        <div><b id="ch">-</b><small>시간</small></div>
-        <div><b id="cm">-</b><small>분</small></div>
-        <div><b id="cs">-</b><small>초</small></div>
+        <h2>신년맞이 이벤트<br>계약하시면 한 가지를 드립니다</h2>
+        <p class="sub">새해를 맞아 준비한 이벤트입니다.</p>
       </div>
     </div>
     <div class="ev">
@@ -233,7 +229,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
         <p>일반형에서 프리미엄으로 올려 드립니다.</p>
       </div>
     </div>
-    <p class="note">혜택 1과 2 중 한 가지를 선택합니다. 적용 조건은 상담 때 안내드립니다.</p>
+    <p class="note">혜택 1과 2 중 한 가지를 선택합니다. 이벤트 기간과 적용 조건은 상담 때 안내드립니다.</p>
     <div class="cta"><a class="btn main" href="#ask" data-ev="ask_event">이벤트 포함 상담 예약</a></div>
   </div>
 </section>
@@ -371,12 +367,13 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
       <details><summary>하자가 생기면 어떻게 하나요?</summary><p>아무리 꼼꼼히 마감해도 하자는 생길 수 있습니다. 그럴 때는 기간을 따지지 않고 확인해서 보수합니다. 지금까지도 그렇게 해 왔습니다. 범위와 진행 방식은 계약 전에 설명드립니다.</p></details>
       <details><summary>설계하는 사람과 시공하는 팀이 다른가요?</summary><p>같습니다. 처음 상담한 디자이너의 설계가 현장 마감까지 이어지도록 한 팀이 진행합니다.</p></details>
       <details><summary>사진이나 평면도만 보내도 상담이 되나요?</summary><p>사진 한 장, 평면도 한 장만 보내 주셔도 됩니다. 어떻게 하면 좋을지 먼저 말씀드립니다.</p></details>
-      <details><summary>이벤트는 어떻게 받나요?</summary><p>12월 31일까지 계약하시면 100만 원 상당 인덕션 또는 식기세척기 증정, 삼성 시스템에어컨 무상 업그레이드 중 한 가지를 고르실 수 있습니다. 적용 조건은 상담 때 안내드립니다.</p></details>
+      <details><summary>이벤트는 어떻게 받나요?</summary><p>신년맞이 이벤트로 계약하시면 100만 원 상당 인덕션 또는 식기세척기 증정, 삼성 시스템에어컨 무상 업그레이드 중 한 가지를 고르실 수 있습니다. 기간과 적용 조건은 상담 때 안내드립니다.</p></details>
     </div>
   </div>
 </section>
 
 <section class="ask" id="ask">
+  <p class="lgnote" id="lgnote" hidden>임직원 전용 프로모션 안내를 보고 오셨습니다. 접수하시면 임직원 혜택 상담으로 안내해 드립니다.</p>
   <div class="wrap askgrid">
     <div class="reveal">
       <h2>우리 집 상담 예약</h2>
@@ -409,7 +406,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
         <label>이름<input id="f_n" type="text" autocomplete="name" placeholder="예: 홍길동" maxlength="20" required></label>
         <label>연락처<input id="f_c" type="tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678" maxlength="13" required></label>
         <label class="agree"><input id="f_g" type="checkbox" required><span>개인정보 수집·이용에 동의합니다. <a href="#" id="agree_more">내용 보기</a></span></label>
-        <p class="agree_t" id="agree_t" hidden>수집 항목: 이름, 연락처, 입력하신 상담 내용. 이용 목적: 상담 연락과 일정 안내. 보유 기간: 상담이 끝난 뒤 1년 안에 파기합니다. 동의하지 않으실 수 있으나 동의하지 않으면 상담 접수가 어렵습니다. 전화(010-8508-6457)로는 바로 상담하실 수 있습니다.</p>
+        <p class="agree_t" id="agree_t" hidden>수집 항목: 이름, 연락처, 입력하신 상담 내용. 이용 목적: 상담 연락과 일정 안내. 보유 기간: 상담이 끝난 뒤 1년 안에 파기합니다. 접수 내용은 구글 시트와 Gmail에 보관되며 구글의 해외 서버가 이용될 수 있습니다. 동의하지 않으실 수 있으나 동의하지 않으면 상담 접수가 어렵습니다. 전화(010-8508-6457)로는 바로 상담하실 수 있습니다.</p>
         <input type="text" id="f_h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button class="btn olive" type="submit" data-ev="sms_submit">문자 작성하고 상담 예약</button>
         <p class="after">누르면 문자 작성 화면이 열립니다. 전송은 직접 누르셔야 전달됩니다.</p>
@@ -447,25 +444,6 @@ function onScroll(){
 }
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-// 12월 31일 자정(한국 시각)까지. 지나면 카운트다운과 이벤트 문구를 숨긴다
-const END=new Date('2027-01-01T00:00:00+09:00');
-const pad=n=>String(n).padStart(2,'0');
-function tick(){
-  const now=new Date(),box=document.getElementById('count');
-  if(now>=END){
-    box.style.display='none';
-    document.getElementById('event').style.display='none';
-    document.querySelectorAll('.pill').forEach(e=>e.style.display='none');
-    return;
-  }
-  const s=Math.floor((END-now)/1000);
-  document.getElementById('cd').textContent=Math.floor(s/86400);
-  document.getElementById('ch').textContent=pad(Math.floor(s%86400/3600));
-  document.getElementById('cm').textContent=pad(Math.floor(s%3600/60));
-  document.getElementById('cs').textContent=pad(s%60);
-}
-tick();setInterval(tick,1000);
-
 // 상담 접수 시트 주소. 구글 Apps Script 배포 주소를 넣으면 폼 내용이 시트에도 쌓인다. 비어 있으면 문자·이메일만 쓴다
 const SHEET_URL='https://script.google.com/macros/s/AKfycbx_cx4OY94yWRQAmBZgd_v_6TJ1keFGVGelCrA1miFYlMl7HM1yf2L9TLslwl9hsOcF/exec';
 if(SHEET_URL)document.getElementById('priv').textContent='입력한 이름과 연락처는 상담 연락을 위해서만 오네스토에 전달됩니다.';
@@ -487,6 +465,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 addEventListener('pagehide',flushLog);
 setInterval(flushLog,30000);
 dataLayer.push({event:'visit'});
+if(/^(lg|samsung)/i.test(SRC))document.getElementById('lgnote').hidden=false;
 
 // 문자 상담: 입력한 내용으로 문자 본문을 만든다
 document.getElementById('f').addEventListener('submit',e=>{
