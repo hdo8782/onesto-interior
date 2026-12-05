@@ -138,9 +138,14 @@ details p{padding:0 18px 18px;color:var(--mute);font-size:15px}
 .lgnote[hidden]{display:none}
 .form .after{font-size:12.5px;color:var(--mute);text-align:center}
 #review[hidden]{display:none}
-.rv{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.rv img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:12px;background:#111;box-shadow:0 4px 14px rgba(0,0,0,.1)}
-@media(min-width:760px){.rv{grid-template-columns:repeat(3,1fr);gap:16px}}
+.qs{margin-top:24px;display:grid;grid-template-columns:1fr;gap:12px}
+.qc{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.qc blockquote{font-size:16px;line-height:1.7;font-weight:600}
+.qc figcaption{margin-top:10px;font-size:13.5px;color:var(--mute);font-weight:700}
+.thn{margin-top:28px;font-size:13.5px;color:var(--mute);font-weight:700}
+.th{margin-top:10px;display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}
+.th img{flex:0 0 112px;width:112px;height:112px;object-fit:cover;object-position:center top;border:1px solid var(--line);border-radius:10px;background:#111;scroll-snap-align:start}
+@media(min-width:760px){.qs{grid-template-columns:repeat(2,1fr);gap:16px}.th img{flex-basis:132px;width:132px;height:132px}}
 .dl{margin-top:22px;list-style:none;display:grid;gap:12px;font-size:15px;line-height:1.55}
 .dl li b{display:block;margin-bottom:2px;font-size:15.5px}
 .dg{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px}
@@ -239,7 +244,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
     <h2>인테리어를 맡기기 전에<br>가장 걱정되는 것</h2>
     <div class="worry">
       <div>
-        <p class="q">시공 뒤에 하자가 생길까 봐</p>
+        <p class="q">공사가 끝난 뒤 불편한 곳이 생길까 봐</p>
         <p class="a">벽 안의 구조까지 챙겨서 시공합니다. 문제가 생기면 전화 한 통이면 됩니다.</p>
       </div>
       <div>
@@ -286,7 +291,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
     <div class="line"></div>
     <ul>
       <li>시공 중에 꼼꼼하게 확인하고 바로잡기 때문에 보수로 다시 방문하는 일이 많지 않습니다.</li>
-      <li>하자가 생기면 기간을 따지지 않고 확인해서 보수합니다.</li>
+      <li>불편한 곳이 생기면 기간을 따지지 않고 확인해서 보수합니다.</li>
       <li>접수는 전화 010-8508-6457 한 곳입니다.</li>
       <li>A/S 범위와 진행 방식은 계약 전에 설명드립니다.</li>
     </ul>
@@ -322,9 +327,17 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
 
 <section class="blk" id="review" style="padding-top:0" hidden>
   <div class="wrap reveal">
-    <h2>고객 후기</h2>
-    <p class="sec-lead">공사가 끝난 뒤 고객님들이 카카오톡으로 보내 주신 메시지입니다. 이름과 프로필, 동호수는 가렸습니다.</p>
-    <div class="rv" id="rv"></div>
+    <h2>고객님들께서 보내신 메시지</h2>
+    <p class="sec-lead">공사가 끝난 뒤 고객님들께서 카카오톡으로 보내 주신 메시지입니다. 이름과 프로필, 동호수는 가렸습니다.</p>
+    <div class="qs">
+      <figure class="qc"><blockquote>마루공사까지 As 목요일에 잘받았습니다. 집 너무 이뻐서 다들 모델하우스라고 하네요. 이쁘게 튼튼하게 만들어주셔서 넘넘 감사합니다!</blockquote><figcaption>옥수동 현장 고객님</figcaption></figure>
+      <figure class="qc"><blockquote>진짜 실장님만큼 꼼꼼하고 세심한분 만나기 쉽지 않아여. 맡기는 사람이 더 감사한 상황이예여!!</blockquote><figcaption>회천 현장 고객님</figcaption></figure>
+      <figure class="qc"><blockquote>저희가족들 모두 소장님 작품에 완전 대박 만족하며 지내고 있습니다. 지인 2분도 소장님 명함 가져가셨습니다.</blockquote><figcaption>북가좌동 현장 고객님</figcaption></figure>
+      <figure class="qc"><blockquote>실장님 만난게 정말 복입니다! 멀고 추운 저희집 꼼꼼하고 튼튼하고 예쁘게 만들어 주셔서 정말 감사해요!</blockquote><figcaption>회천 현장 고객님</figcaption></figure>
+      <figure class="qc"><blockquote>끝까지 신경 써주시고 챙겨주셔서 정말 감사드려요. 저도 주변에 인테리어 하는 분들 있으면 자신 있게 대표님 추천할게요.</blockquote><figcaption>옥수동 현장 고객님</figcaption></figure>
+    </div>
+    <p class="thn">카카오톡 원본</p>
+    <div class="th" id="rv"></div>
   </div>
 </section>
 
@@ -364,7 +377,7 @@ footer{padding:30px 0 22px;color:var(--mute);font-size:13px;text-align:center}
     <div class="faq">
       <details><summary>상담이나 실측만 받아도 되나요?</summary><p>네. 실측과 상담은 무료입니다. 연락처와 공사할 곳, 지역, 시기를 남겨 주시면 연락드려 일정을 잡습니다.</p></details>
       <details><summary>비용은 어떻게 정해지나요?</summary><p>평형과 공사 범위(전체 공사인지 일부 공사인지)에 따라 달라집니다. 실측을 한 뒤에 공사 범위별로 견적서를 드립니다. 평형과 원하는 범위를 알려 주시면 상담 때 어느 정도 규모가 될지 먼저 말씀드립니다.</p></details>
-      <details><summary>하자가 생기면 어떻게 하나요?</summary><p>아무리 꼼꼼히 마감해도 하자는 생길 수 있습니다. 그럴 때는 기간을 따지지 않고 확인해서 보수합니다. 지금까지도 그렇게 해 왔습니다. 범위와 진행 방식은 계약 전에 설명드립니다.</p></details>
+      <details><summary>공사가 끝난 뒤 불편한 곳이 생기면 어떻게 하나요?</summary><p>아무리 꼼꼼히 마감해도 불편한 곳은 생길 수 있습니다. 그럴 때는 기간을 따지지 않고 확인해서 보수합니다. 지금까지도 그렇게 해 왔습니다. 범위와 진행 방식은 계약 전에 설명드립니다.</p></details>
       <details><summary>설계하는 사람과 시공하는 팀이 다른가요?</summary><p>같습니다. 처음 상담한 디자이너의 설계가 현장 마감까지 이어지도록 한 팀이 진행합니다.</p></details>
       <details><summary>사진이나 평면도만 보내도 상담이 되나요?</summary><p>사진 한 장, 평면도 한 장만 보내 주셔도 됩니다. 어떻게 하면 좋을지 먼저 말씀드립니다.</p></details>
       <details><summary>이벤트는 어떻게 받나요?</summary><p>신년맞이 이벤트로 계약하시면 100만 원 상당 인덕션 또는 식기세척기 증정, 삼성 시스템에어컨 무상 업그레이드 중 한 가지를 고르실 수 있습니다. 기간과 적용 조건은 상담 때 안내드립니다.</p></details>
@@ -499,12 +512,10 @@ document.getElementById('fb_copy').addEventListener('click',e=>{
 
 window.dataLayer=window.dataLayer||[];
 // 고객 후기 캡처: 이름·프로필·연락처·동호수를 가린 사진만 img 폴더에 넣은 뒤 파일명을 적는다. 비어 있으면 후기 구간은 나오지 않는다
-const REVIEWS=['review_01.jpg','review_07.jpg','review_02.jpg','review_03.jpg','review_08.jpg','review_04.jpg','review_05.jpg','review_06.jpg','review_09.jpg','review_10.jpg','review_11.jpg','review_12.jpg']; // 이름·프로필을 가린 후기만 넣는다
+const REVIEWS=['review_01.jpg','review_02.jpg','review_04.jpg','review_05.jpg','review_06.jpg','review_08.jpg','review_09.jpg','review_10.jpg','review_12.jpg']; // 이름·프로필을 가린 후기만 넣는다
 if(REVIEWS.length){
   const box=document.getElementById('rv');
   REVIEWS.forEach((f,i)=>{const im=new Image();im.src='img/'+f;im.alt='고객 카카오톡 후기 '+(i+1);im.loading='lazy';box.appendChild(im)});
-  const fill=()=>{const c=innerWidth>=760?3:2,r=REVIEWS.length%c,last=box.lastElementChild;last.style.gridColumn=r?'span '+(c-r+1):'';last.style.aspectRatio=r?'auto':''};
-  fill();addEventListener('resize',fill);
   document.getElementById('review').hidden=false;
 }
 
